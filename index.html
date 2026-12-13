@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#d8d0bd" />
+  <title>COUNTRYSIDE : THE FIRST HOUSE</title>
+</head>
+<body>
+  <div id="app">
+    <canvas id="world"></canvas>
+    <div id="loading"><div class="loading-mark">COUNTRYSIDE</div><div class="loading-sub">THE FIRST HOUSE · 01</div><div class="loading-bar"><i></i></div></div>
+    <header class="topbar"><span>COUNTRYSIDE</span><span>THE FIRST HOUSE <b>01</b></span></header>
+    <div id="hint">画面をドラッグして見回す · 左下で移動</div>
+    <div id="crosshair"></div>
+    <div id="toast"></div>
+    <div class="controls">
+      <div id="stick-zone"><div id="stick-base"><div id="stick-knob"></div></div></div>
+      <div class="right-controls">
+        <button id="look-help" aria-label="操作説明">?</button>
+        <button id="door-button">引き戸を開ける</button>
+      </div>
+    </div>
+    <div id="help">
+      <div class="help-card">
+        <div class="help-title">操作方法</div>
+        <p><b>スマホ</b>：左下のスティックで移動／画面右側をドラッグして視点移動</p>
+        <p><b>PC</b>：WASDで移動／マウスで視点移動（画面をクリック）／Shiftで歩行速度アップ</p>
+        <p>引き戸の近くで「引き戸を開ける」を押すと庭へ出られます。</p>
+        <button id="close-help">探索を始める</button>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
